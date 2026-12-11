@@ -16,7 +16,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr120_r2700_2/visual/base_link.dae"/>
+          <mesh filename="package://${package_name}/meshes/kr120_r2700_2/visual/base_link.glb"/>
         </geometry>
         <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
       </visual>
@@ -36,7 +36,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr120_r2700_2/visual/link_1.dae"/>
+          <mesh filename="package://${package_name}/meshes/kr120_r2700_2/visual/link_1.glb"/>
         </geometry>
         <origin rpy="-3.1415853071795867 0.0 -0.0" xyz="0.0 -2.24506295915028e-06 0.3055999999917534"/>
       </visual>
@@ -55,7 +55,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr120_r2700_2/visual/link_2.dae"/>
+          <mesh filename="package://${package_name}/meshes/kr120_r2700_2/visual/link_2.glb"/>
         </geometry>
         <origin rpy="1.5708 4.70197740325743e-38 1.5707963267948966" xyz="-0.6450002644664161 -0.32999999999999996 0.07199987584518178"/>
       </visual>
@@ -74,7 +74,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr120_r2700_2/visual/link_3.dae"/>
+          <mesh filename="package://${package_name}/meshes/kr120_r2700_2/visual/link_3.glb"/>
         </geometry>
         <origin rpy="1.5708 -0.0 -0.0" xyz="-0.33000000000000007 1.7950002644664158 0.17499987584518176"/>
       </visual>
@@ -93,7 +93,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr120_r2700_2/visual/link_4.dae"/>
+          <mesh filename="package://${package_name}/meshes/kr120_r2700_2/visual/link_4.glb"/>
         </geometry>
         <origin rpy="-2.3561908169838683 1.570791132121014 -2.356194490195718" xyz="-1.9099960108820213 4.129442461990345e-06 1.1580070158075508"/>
       </visual>
@@ -112,7 +112,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr120_r2700_2/visual/link_5.dae"/>
+          <mesh filename="package://${package_name}/meshes/kr120_r2700_2/visual/link_5.glb"/>
         </geometry>
         <origin rpy="1.5708036732051034 -1.3492460511333464e-11 3.673218595765785e-06" xyz="-1.5500066632103429 1.9099963634816575 -0.09599454824282903"/>
       </visual>
@@ -131,7 +131,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr120_r2700_2/visual/link_6.dae"/>
+          <mesh filename="package://${package_name}/meshes/kr120_r2700_2/visual/link_6.glb"/>
         </geometry>
         <origin rpy="-2.6779399020961754 1.5707881132943111 -2.6779472485198745" xyz="-1.909990058387737 1.175686397665934e-05 1.7165136789755477"/>
       </visual>

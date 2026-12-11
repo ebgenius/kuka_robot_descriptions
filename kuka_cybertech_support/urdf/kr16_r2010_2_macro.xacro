@@ -11,7 +11,7 @@
       </collision>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr16_r2010_2/visual/base_link.stl"/>
+          <mesh filename="package://${package_name}/meshes/kr16_r2010_2/visual/base_link.glb"/>
         </geometry>
         <origin rpy="-0.0 0.0 -0.0" xyz="0.0 0.0 0.0"/>
       </visual>
@@ -25,7 +25,7 @@
       </collision>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr16_r2010_2/visual/link_1.stl"/>
+          <mesh filename="package://${package_name}/meshes/kr16_r2010_2/visual/link_1.glb"/>
         </geometry>
         <origin rpy="-0.0 0.0 -0.0" xyz="0.0 0.0 0.0"/>
       </visual>
@@ -39,7 +39,7 @@
       </collision>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr16_r2010_2/visual/link_2.stl"/>
+          <mesh filename="package://${package_name}/meshes/kr16_r2010_2/visual/link_2.glb"/>
         </geometry>
         <origin rpy="-0.0 0.0 -0.0" xyz="0.0 0.0 0.0"/>
       </visual>
@@ -53,7 +53,7 @@
       </collision>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr16_r2010_2/visual/link_3.stl"/>
+          <mesh filename="package://${package_name}/meshes/kr16_r2010_2/visual/link_3.glb"/>
         </geometry>
         <origin rpy="-0.0 0.0 -0.0" xyz="0.0 0.0 0.0"/>
       </visual>
@@ -67,7 +67,7 @@
       </collision>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr16_r2010_2/visual/link_4.stl"/>
+          <mesh filename="package://${package_name}/meshes/kr16_r2010_2/visual/link_4.glb"/>
         </geometry>
         <origin rpy="-0.0 0.0 -0.0" xyz="0.0 0.0 0.0"/>
       </visual>
@@ -81,7 +81,7 @@
       </collision>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr16_r2010_2/visual/link_5.stl"/>
+          <mesh filename="package://${package_name}/meshes/kr16_r2010_2/visual/link_5.glb"/>
         </geometry>
         <origin rpy="-0.0 0.0 -0.0" xyz="0.0 0.0 0.0"/>
       </visual>
@@ -95,7 +95,7 @@
       </collision>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr16_r2010_2/visual/link_6.stl"/>
+          <mesh filename="package://${package_name}/meshes/kr16_r2010_2/visual/link_6.glb"/>
         </geometry>
         <origin rpy="-0.0 0.0 -0.0" xyz="0.0 0.0 0.0"/>
       </visual>
