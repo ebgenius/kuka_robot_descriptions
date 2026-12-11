@@ -16,7 +16,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/lbr_iisy8_r930/visual/base_link.dae"/>
+          <mesh filename="package://${package_name}/meshes/lbr_iisy8_r930/visual/base_link.glb"/>
         </geometry>
         <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
       </visual>
@@ -36,7 +36,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/lbr_iisy8_r930/visual/link_1.dae"/>
+          <mesh filename="package://${package_name}/meshes/lbr_iisy8_r930/visual/link_1.glb"/>
         </geometry>
         <origin rpy="-3.141592653589793 0.0 -0.0" xyz="0.0 -2.2594733444268666e-17 0.1845"/>
       </visual>
@@ -55,7 +55,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/lbr_iisy8_r930/visual/link_2.dae"/>
+          <mesh filename="package://${package_name}/meshes/lbr_iisy8_r930/visual/link_2.glb"/>
         </geometry>
         <origin rpy="1.5707963267948968 -0.0 1.5707963267948966" xyz="-0.30000000000000004 1.83697019872103e-17 0.10110000000000005"/>
       </visual>
@@ -74,7 +74,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/lbr_iisy8_r930/visual/link_3.dae"/>
+          <mesh filename="package://${package_name}/meshes/lbr_iisy8_r930/visual/link_3.glb"/>
         </geometry>
         <origin rpy="1.5707963267948968 -0.0 -0.0" xyz="-2.357445088358655e-17 0.685 0.07740000000000005"/>
       </visual>
@@ -93,7 +93,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/lbr_iisy8_r930/visual/link_4.dae"/>
+          <mesh filename="package://${package_name}/meshes/lbr_iisy8_r930/visual/link_4.glb"/>
         </geometry>
         <origin rpy="1.8369701987210297e-16 1.5707963267948966 0.0" xyz="-0.685 2.980894717829243e-17 0.11389999999999999"/>
       </visual>
@@ -112,7 +112,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/lbr_iisy8_r930/visual/link_5.dae"/>
+          <mesh filename="package://${package_name}/meshes/lbr_iisy8_r930/visual/link_5.glb"/>
         </geometry>
         <origin rpy="1.5707963267948968 -3.749399456654644e-33 -6.123233995736766e-17" xyz="-0.36699999999999994 0.685 -0.05069999999999999"/>
       </visual>
@@ -131,7 +131,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/lbr_iisy8_r930/visual/link_6.dae"/>
+          <mesh filename="package://${package_name}/meshes/lbr_iisy8_r930/visual/link_6.glb"/>
         </geometry>
         <origin rpy="1.2246467991473532e-16 1.5707963267948966 0.0" xyz="-0.685 -1.8880469982331386e-17 0.4506999999999999"/>
       </visual>

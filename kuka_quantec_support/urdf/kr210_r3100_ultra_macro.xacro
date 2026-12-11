@@ -16,7 +16,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr210_r3100_ultra/visual/base_link.dae"/>
+          <mesh filename="package://${package_name}/meshes/kr210_r3100_ultra/visual/base_link.glb"/>
         </geometry>
         <origin rpy="0.0 -0.0 0.0" xyz="0.0 0.0 0.0"/>
       </visual>
@@ -36,7 +36,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr210_r3100_ultra/visual/link_1.dae"/>
+          <mesh filename="package://${package_name}/meshes/kr210_r3100_ultra/visual/link_1.glb"/>
         </geometry>
         <origin rpy="0.0 -0.0 0.0" xyz="0.0 0.0 -0.675"/>
       </visual>
@@ -55,7 +55,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr210_r3100_ultra/visual/link_2.dae"/>
+          <mesh filename="package://${package_name}/meshes/kr210_r3100_ultra/visual/link_2.glb"/>
         </geometry>
         <origin rpy="1.5707963267948966 0.0 1.5707963267948966" xyz="-0.675 -0.35 4.133182947122317e-17"/>
       </visual>
@@ -74,7 +74,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr210_r3100_ultra/visual/link_3.dae"/>
+          <mesh filename="package://${package_name}/meshes/kr210_r3100_ultra/visual/link_3.glb"/>
         </geometry>
         <origin rpy="1.5707963267948966 0.0 1.5707963267948966" xyz="-2.0250000000000004 -0.35 4.1331829471223196e-17"/>
       </visual>
@@ -93,7 +93,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr210_r3100_ultra/visual/link_4.dae"/>
+          <mesh filename="package://${package_name}/meshes/kr210_r3100_ultra/visual/link_4.glb"/>
         </geometry>
         <origin rpy="3.141592653589793 1.5707963267948966 0.0" xyz="1.9840000000000002 -6.582476545417024e-17 1.75"/>
       </visual>
@@ -112,7 +112,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr210_r3100_ultra/visual/link_5.dae"/>
+          <mesh filename="package://${package_name}/meshes/kr210_r3100_ultra/visual/link_5.glb"/>
         </geometry>
         <origin rpy="1.5707963267948966 0.0 1.5707963267948966" xyz="-1.9840000000000002 -1.75 4.133182947122316e-17"/>
       </visual>
@@ -131,7 +131,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://${package_name}/meshes/kr210_r3100_ultra/visual/link_6.dae"/>
+          <mesh filename="package://${package_name}/meshes/kr210_r3100_ultra/visual/link_6.glb"/>
         </geometry>
         <origin rpy="3.141592653589793 1.5707963267948966 0.0" xyz="1.9840000000000002 -6.582476545417024e-17 1.75"/>
       </visual>
