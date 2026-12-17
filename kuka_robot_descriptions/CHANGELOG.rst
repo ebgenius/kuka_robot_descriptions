@@ -2,6 +2,9 @@
 Changelog for package kuka_robot_descriptions
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+
 1.1.2 (2026-07-20)
 ------------------
 

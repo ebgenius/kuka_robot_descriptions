@@ -2,6 +2,12 @@
 Changelog for package kuka_fortec_support
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Add the KR 640 R2800-2 robot model.
+* Enable mxAutomation multi-robot control.
+* Pass the driver version to the mock hardware interface.
+
 1.1.2 (2026-07-20)
 ------------------
 

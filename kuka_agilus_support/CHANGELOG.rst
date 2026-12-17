@@ -2,6 +2,11 @@
 Changelog for package kuka_agilus_support
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Enable mxAutomation multi-robot control.
+* Pass the driver version to the mock hardware interface.
+
 1.1.2 (2026-07-20)
 ------------------
 

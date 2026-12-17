@@ -2,6 +2,9 @@
 Changelog for package kuka_gazebo
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+
 1.1.2 (2026-07-20)
 ------------------
 * Fix kuka_gazebo binary package build

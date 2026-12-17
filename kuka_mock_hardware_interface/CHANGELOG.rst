@@ -2,6 +2,10 @@
 Changelog for package kuka_mock_hardware_interface
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Add brake test parameters and interfaces.
+
 1.1.2 (2026-07-20)
 ------------------
 
