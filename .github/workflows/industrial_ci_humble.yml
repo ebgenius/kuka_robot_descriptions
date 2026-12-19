@@ -9,14 +9,12 @@ on:
   pull_request:
     branches:
       - humble
-      - master
 
   schedule:
     # Run every Monday at 1PM UTC
     - cron: 0 13 * * 1
 jobs:
   industrial_ci:
-    if: github.event_name != 'pull_request' || github.base_ref == 'humble' || github.repository == 'ebgenius/kuka_robot_descriptions'
     name: ROS-Industrial CI
     strategy:
       matrix:
@@ -36,14 +34,13 @@ jobs:
       DEBUG_BASH: true
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout scheduled revision
+      - name: Checkout code
         if: github.event.schedule != ''
         uses: actions/checkout@v2
         with:
           fetch-depth: 0
-          # This fork carries its meshes on master and has no humble branch.
-          ref: ${{ github.repository == 'ebgenius/kuka_robot_descriptions' && github.sha || 'humble' }}
-      - name: Checkout event revision
+          ref: humble
+      - name: Checkout humble branch for scheduled runs
         if: github.event.schedule == ''
         uses: actions/checkout@v2
         with:
