@@ -88,6 +88,7 @@ repos:
     rev: v22.1.8
     hooks:
       - id: clang-format
+        exclude: '^meshkit\.lock\.json$'
 
   - repo: local
     hooks:
